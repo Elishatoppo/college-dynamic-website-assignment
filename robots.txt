@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elishatoppo.github.io/college-dynamic-website-assignment/sitemap.xml
