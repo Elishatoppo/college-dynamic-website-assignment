@@ -1,0 +1,109 @@
+ * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: #EEF4FA;
+            font-family: Arial, sans-serif;
+        }
+
+        .auth-container {
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(16, 42, 67, 0.12);
+        }
+
+        h1 {
+            color: #102A43;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #64748B;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #243B53;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            height: 45px;
+            padding: 10px 12px;
+            border: 1px solid #D8E2EE;
+            border-radius: 7px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus, select:focus {
+            border-color: #2563EB;
+        }
+
+        button {
+            width: 100%;
+            height: 46px;
+            background: #2563EB;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1D4ED8;
+        }
+
+        #message {
+            text-align: center;
+            font-size: 13px;
+            color: #DC2626;
+            margin-top: 12px;
+        }
+
+        .bottom-text {
+            text-align: center;
+            margin-top: 22px;
+            color: #64748B;
+            font-size: 14px;
+        }
+
+        a {
+            color: #2563EB;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .home-link {
+            display: block;
+            text-align: center;
+            margin-top: 18px;
+            font-size: 13px;
+        }
